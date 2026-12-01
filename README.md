@@ -1,46 +1,49 @@
-# EX. No.3.1. CREATE 3D MODEL FROM ORTHOGRAPHIC PROJECTION
-## DATE:
+# EX. NO.3.1. CREATE 3D MODEL FROM ORTHOGRAPHIC PROJECTION
 
-## AIM:
-To create a 3D model from given orthographic projection.
+DATE:1/12/2026
+REF NO:26018139
+NAME:BARATH B
 
-## REQUIREMENTS:
-1. Autodesk fusion 360
-2. Windows 10
-3. 16 GB of RAM (integrated graphics recommend 1 GB or more)
-4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
-## PROCEDURE:
-1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch.
+AIM:
 
-![image](https://user-images.githubusercontent.com/113594316/198551199-8d9b7f6c-6ea7-4d59-8e8c-173f2b5e088f.png)
+To create a 3d model from the given orthographic projection using fusion 360.
 
-4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
+ REQUIREMENTS:
 
-![image](https://user-images.githubusercontent.com/113594316/198551220-c7aa6694-4427-48e2-9d91-cd7e9615d651.png)
+1. autodesk fusion 360
+2. windows 10
+3. 16 gb of ram 
+4. 2.5 mbps or faster download and 500 kbps or faster upload
 
-5.	Use inspect feature to measure the dimensions of sketch.
+PROCEDURE:
 
-![image](https://user-images.githubusercontent.com/113594316/198551270-45875855-43a7-4471-af35-bd10cd9dd153.png)
+1. open autodesk fusion 360 and create a new design file. select the sketch option.
 
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
+2. select the required plane for sketching.
 
-![image](https://user-images.githubusercontent.com/113594316/198551309-8d7ac6c8-6740-479f-8186-195c89823fda.png)
+3. use sketching tools like line, circle, arc, rectangle and polygon to draw the given sketch.
 
-7.	Use extrude option to convert 3D model from sketch
+4. use modifying tools like trim, cut, mirror and move to edit the sketch as required.
 
-![image](https://user-images.githubusercontent.com/113594316/198551340-fe1f3b48-df79-44ef-a4ae-ff1cd22503ea.png)
+5. use the inspect option to measure and check the dimensions of the sketch.
 
-8.	After finishing the model convert to drawing sheet per  ISO standard.
+6. after completing the sketch, click on finish sketch to complete the 2d sketch.
 
-![image](https://user-images.githubusercontent.com/113594316/198551370-54509915-ec69-4862-9c17-156d61a83b11.png)
+7. use the extrude option to convert the 2d sketch into a 3d model. enter the required distance and complete the operation.
 
-## INPUT:
-![image](https://user-images.githubusercontent.com/113594316/198551872-276f8b80-bea8-4d4a-b2e8-bfdcd1e9d3cc.png)
+8. after completing the 3d model, create a drawing sheet according to iso standards and arrange the required views.
 
-## OUTPUT:
 
-## RESULT:
-Thus, 3D model is created from orthographic projection.
+ INPUT:
+
+<img width="1920" height="1080" alt="Screenshot 2026-12-01 221919" src="https://github.com/user-attachments/assets/56caeff5-231b-45a9-879d-f8c23dd5836c" />
+
+
+OUTPUT:
+
+<img width="1920" height="1080" alt="Screenshot 2026-12-01 221951" src="https://github.com/user-attachments/assets/b4caf53f-1902-4097-b335-7d1bba20770a" />
+
+
+ RESULT:
+thus, the 3d model was created from the given orthographic projection using fusion 360.
